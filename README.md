@@ -132,7 +132,7 @@ Before contributing, please review the [Contribution Guidelines](https://github.
 
 - [Wendell Piez's OSCAL Profile Import Examiner](https://wendellpiez.github.io/XMLjellysandwich/oscal/import-examiner/): [XMLJellySandwich]((https://github.com/wendellpiez/XMLjellysandwich)): a web-based, in-browser XSLT transform system leveraging SaxonJS. [@wendellpiez](https://github.com/wendellpiez) has focused one demo on validating an OSCAL profile in XML form by validating upstream catalog references.
 
-- [OSCAL Offline Editor](https://github.com/adrianweidig/oscal-offline-editor) - German-language desktop browser editor for local OSCAL JSON. The MIT-licensed app runs offline from a single HTML file and supports editing and validation across all eight OSCAL 1.2.3 models.
+- [OSCAL Offline Editor](https://github.com/adrianweidig/oscal-offline-editor) - Open, edit, and validate local OSCAL JSON files in a browser. The German-language editor runs offline and supports all eight OSCAL 1.2.3 models.
 
 ## Articles and Blog Posts
 
