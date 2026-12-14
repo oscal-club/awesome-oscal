@@ -29,11 +29,15 @@ Before contributing, please review the [Contribution Guidelines](https://github.
 
 - [RedHat's OSCAL profiles](https://github.com/RedHatProductSecurity/oscal-profiles): a collection of OSCAL custom profiles for testing with FedRAMP HIGH baseline profile.
 
+- [Secure Controls Framework (SCF) catalog](https://tools.scfconnectlabs.com/): a comprehensive catalog of cybersecurity and privacy controls, with mappings to worldwide compliance standards.
+
 ## Tools
 
 - [Alex Koderman's oscal4neo4j](https://github.com/Agh42/oscal4neo4j): a collection of scripts in Neo4j's Cypher query language to load OSCAL catalog data in JSON format into its graph database, potentially for use with [the Red Team Project's Security Control Knowledge Graph](https://gitlab.com/redteam-project/sckg).
 
 - [Brian Ruf's OSCAL-GUI](https://github.com/brian-ruf/OSCAL-GUI): an example PHP web interface developed by [@brian-ruf](https://github.com/brian-ruf) of former FedRAMP fame. It has core presentation logic, file import, format conversion, and working profile resolution.
+
+- [Ciqualia's Complaica](https://ciqualia.com/complaica/oscal/): an ISMS platform that imports OSCAL catalogs such as NIST SP 800-53, BSI IT-Grundschutz++ and custom organizational catalogs, keeps them versioned and refreshed from their online sources, and exports them back to OSCAL.
 
 - [CivicActions' compliance-io](https://github.com/CivicActions/compliance-io): a library for composable functions for conversion from OpenControl to OSCAL.
 
@@ -105,6 +109,8 @@ Before contributing, please review the [Contribution Guidelines](https://github.
 
 - [OSCAL Club's oscal-cli-action](https://github.com/oscal-club/oscal-cli-action): a reusable action for developers to repeatedly and reliably use NIST's [`oscal-cli`](https://github.com/usnistgov/oscal-cli) for continuous integration or continuous deployment tasks on [the GitHub Actions service](https://docs.github.com/en/actions).
 
+- [PolicyCortex](https://policycortex.com/solutions/nist-800-53): a cloud compliance and authorization platform that generates OSCAL 1.1.2 System Security Plans (SSP), Security Assessment Reports (SAR), and Plans of Action and Milestones (POA&M) from one implementation record with an offline SHA3-256 evidence-stream verifier.
+
 - [Project SledgeHammer](https://github.com/sunstonesecure-robert/sledgehammer): a project by Robert Ficcaglia and members of the Kubernetes Policy Working Group with an example of using OSCAL and SBOMs (SPDX at this time) as generated with Open Policy Agent (OPA) policies for Kubernetes clusters.
 
 - [Ramper](https://ramper.io/). Ramper is a FedRAMP lifecycle automation web application emphasizing Continuous Monitoring. It is a single source of truth for all Plan of Action and Milestone. It is equipped with real-time analytics, and produces monthly FedRAMP POA&M Excel and [OSCAL POA&M](https://ramper.io/oscal) files for FedRAMP PMO or a CSP's approving agency.
@@ -118,6 +124,8 @@ Before contributing, please review the [Contribution Guidelines](https://github.
 
 - [RegScale](https://regscale.com/oscal): RegScale Community Edition is a free to use, real-time Governance, Risk and Compliance (GRC) platform that deploys in any environment, integrating with security and compliance tools via API to keep compliance documentation continuously up to date.  GRC staff can work in the UI, engineers can write to the API, and OSCAL v1.0 content is automatically generated on demand.
 
+- [Reposol](https://github.com/philippkatsch/security-management-OSCAL): a web-based graphical editor and management platform for NIST OSCAL documents across the compliance lifecycle. Features visual catalog authoring, profile tailoring with parameter overrides, multi-format import (JSON/YAML/XML), and a [live browser demo](https://security-management-oscal.fly.dev/).
+
 - [Risk Redux's Control Freak](https://github.com/risk-redux/control_freak): a delightful Ruby on Rails application using the NIST 800-53 control catalogs in OSCAL JSON format to make the controls easily searchable.
 
 - [Roscal](https://github.com/gborough/roscal): a Rust based project aiming to build a collection of tools and libraries for OSCAL model building/manipulation/visualisation, conversion and normalisation between various existing security stardard formats and schemas, automation and integration for continuously documentation update and security posture monitoring in various environments, with long term goal of automatic security and control enforcement based on OSCAL models in Docs-as-Code style.
@@ -130,7 +138,11 @@ Before contributing, please review the [Contribution Guidelines](https://github.
 
 - [SHR Group's OSCAL Diagram Exmaples](https://gitlab.com/shrgroup/oss/compliance-as-code/example-diagrams): a collection of documentation and diagrams for advanced OSCAL use cases, primarily showing how to interrelate data inside OSCAL component definitions.
 
+- [Venturalitica SDK](https://github.com/Venturalitica/venturalitica-sdk): Open-source Python SDK that uses OSCAL for policy-as-code enforcement in ML training pipelines. Generates OSCAL catalog and component definitions for EU AI Act (Arts. 9–15) and ISO 42001 compliance. Also produces CycloneDX ML BOM and Annex IV documentation. `pip install venturalitica`
+
 - [Wendell Piez's OSCAL Profile Import Examiner](https://wendellpiez.github.io/XMLjellysandwich/oscal/import-examiner/): [XMLJellySandwich]((https://github.com/wendellpiez/XMLjellysandwich)): a web-based, in-browser XSLT transform system leveraging SaxonJS. [@wendellpiez](https://github.com/wendellpiez) has focused one demo on validating an OSCAL profile in XML form by validating upstream catalog references.
+
+- [agent-access-review](https://github.com/Mihirajmera/agent-access-review): a Python CLI that reviews AI agent and MCP server access against 12 controls and exports OSCAL 1.1.2 assessment results, with one observation per agent linked to its SHA-256-hashed evidence file.
 
 - [OSCAL Offline Editor](https://github.com/adrianweidig/oscal-offline-editor) - Open, edit, and validate local OSCAL JSON files in a browser. The German-language editor runs offline and supports all eight OSCAL 1.2.3 models.
 
@@ -178,6 +190,11 @@ Before contributing, please review the [Contribution Guidelines](https://github.
 
 ## Other Resources
 
+- [awesome-terraform-compliance](https://github.com/antonbabenko/awesome-terraform-compliance): curated list of compliance, security, and governance resources for Terraform/OpenTofu, including OSCAL tooling, evidence generation, and framework mappings.
+
+
 - [Brad Hards ISM OSCAL Catalog](https://github.com/bradh/ism-oscal): a community developer's collection of [the Australian Government's Information Security Manual security controls](https://www.cyber.gov.au/acsc/view-all-content/ism) in the form of an OSCAL catalog and profiles (including Essential 8).
 
+- [Baden Hughes NZ ISM OSCAL Catalog, Profiles](https://github.com/badenh/nzism-oscal): a community created OSCAL collection for the [New Zealand Information Security Manual (NZISM) v3.9 November 2025](https://nzism.gcsb.govt.nz/ism-document) - catalog, profiles, resolved profile catalogs
+  
 - [oscal-diagrams](https://github.com/cyght-io/oscal-diagrams): Automatically generated diagrams for visualizing the OSCAL data models.
