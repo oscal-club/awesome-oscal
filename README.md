@@ -144,6 +144,8 @@ Before contributing, please review the [Contribution Guidelines](https://github.
 
 - [agent-access-review](https://github.com/Mihirajmera/agent-access-review): a Python CLI that reviews AI agent and MCP server access against 12 controls and exports OSCAL 1.1.2 assessment results, with one observation per agent linked to its SHA-256-hashed evidence file.
 
+- [OSCAL Offline Editor](https://github.com/adrianweidig/oscal-offline-editor) - Open, edit, and validate local OSCAL JSON files in a browser. The German-language editor runs offline and supports all eight OSCAL 1.2.3 models.
+
 ## Articles and Blog Posts
 
 - [Bill Weber's "The Future of SCAP Is the Missing Gap in OSCAL"](https://www.billweber.io/2022/05/13/the-future-of-scap-is-the-missing-gap-in-oscal/)
