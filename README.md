@@ -35,6 +35,8 @@ Before contributing, please review the [Contribution Guidelines](https://github.
 
 - [Brian Ruf's OSCAL-GUI](https://github.com/brian-ruf/OSCAL-GUI): an example PHP web interface developed by [@brian-ruf](https://github.com/brian-ruf) of former FedRAMP fame. It has core presentation logic, file import, format conversion, and working profile resolution.
 
+- [Chelsea Kelly-Reif's oscal-validate](https://github.com/ChelseaKR/oscal-validate): an offline Python command line validator that checks OSCAL JSON documents (catalog, profile, SSP, component definition, assessment plan, assessment results, POA&M) against NIST's published JSON Schema and Metaschema constraints, and reports identifier, uniqueness, and unresolved-reference findings with the rule behind each one. Structural conformance only; it does not assess whether a control is implemented.
+
 - [CivicActions' compliance-io](https://github.com/CivicActions/compliance-io): a library for composable functions for conversion from OpenControl to OSCAL.
 
 - [CivicActions' ssp-toolkit](https://github.com/CivicActions/ssp-toolkit): a suite of command line utilities in Python to mediate the creation of system security plans in NIST RMF 800-53 Revision 4 in OpenControl format. It can now export SSPs to OSCAL.
@@ -131,8 +133,6 @@ Before contributing, please review the [Contribution Guidelines](https://github.
 - [SHR Group's OSCAL Diagram Exmaples](https://gitlab.com/shrgroup/oss/compliance-as-code/example-diagrams): a collection of documentation and diagrams for advanced OSCAL use cases, primarily showing how to interrelate data inside OSCAL component definitions.
 
 - [Wendell Piez's OSCAL Profile Import Examiner](https://wendellpiez.github.io/XMLjellysandwich/oscal/import-examiner/): [XMLJellySandwich]((https://github.com/wendellpiez/XMLjellysandwich)): a web-based, in-browser XSLT transform system leveraging SaxonJS. [@wendellpiez](https://github.com/wendellpiez) has focused one demo on validating an OSCAL profile in XML form by validating upstream catalog references.
-
-- [Chelsea Kelly-Reif's oscal-validate](https://github.com/ChelseaKR/oscal-validate): an offline Python command line validator that checks OSCAL JSON documents (catalog, profile, SSP, component definition, assessment plan, assessment results, POA&M) against NIST's published JSON Schema and Metaschema constraints, and reports identifier, uniqueness, and unresolved-reference findings with the rule behind each one. Structural conformance only; it does not assess whether a control is implemented.
 
 ## Articles and Blog Posts
 
