@@ -35,6 +35,8 @@ Before contributing, please review the [Contribution Guidelines](https://github.
 
 - [Alex Koderman's oscal4neo4j](https://github.com/Agh42/oscal4neo4j): a collection of scripts in Neo4j's Cypher query language to load OSCAL catalog data in JSON format into its graph database, potentially for use with [the Red Team Project's Security Control Knowledge Graph](https://gitlab.com/redteam-project/sckg).
 
+- [aws-compliance-as-code](https://github.com/Mihirajmera/aws-compliance-as-code): read-only AWS control checks mapped to NIST 800-53, SOC 2, ISO 27001 and CIS, exported as OSCAL 1.1.2 assessment results with SHA-256-hashed evidence.
+
 - [Brian Ruf's OSCAL-GUI](https://github.com/brian-ruf/OSCAL-GUI): an example PHP web interface developed by [@brian-ruf](https://github.com/brian-ruf) of former FedRAMP fame. It has core presentation logic, file import, format conversion, and working profile resolution.
 
 - [Ciqualia's Complaica](https://ciqualia.com/complaica/oscal/): an ISMS platform that imports OSCAL catalogs such as NIST SP 800-53, BSI IT-Grundschutz++ and custom organizational catalogs, keeps them versioned and refreshed from their online sources, and exports them back to OSCAL.
