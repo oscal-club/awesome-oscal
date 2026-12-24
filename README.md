@@ -33,6 +33,8 @@ Before contributing, please review the [Contribution Guidelines](https://github.
 
 ## Tools
 
+- [agent-access-review](https://github.com/Mihirajmera/agent-access-review): a Python CLI that reviews AI agent and MCP server access against 12 controls and exports OSCAL 1.1.2 assessment results, with one observation per agent linked to its SHA-256-hashed evidence file.
+
 - [Alex Koderman's oscal4neo4j](https://github.com/Agh42/oscal4neo4j): a collection of scripts in Neo4j's Cypher query language to load OSCAL catalog data in JSON format into its graph database, potentially for use with [the Red Team Project's Security Control Knowledge Graph](https://gitlab.com/redteam-project/sckg).
 
 - [Brian Ruf's OSCAL-GUI](https://github.com/brian-ruf/OSCAL-GUI): an example PHP web interface developed by [@brian-ruf](https://github.com/brian-ruf) of former FedRAMP fame. It has core presentation logic, file import, format conversion, and working profile resolution.
@@ -84,6 +86,8 @@ Before contributing, please review the [Contribution Guidelines](https://github.
 - [IBM's Compliance to Policy Tool](https://github.com/IBM/compliance-to-policy): a framework to bridge the gap between compliance and policy administration with Kubernetes automation and OSCAL catalogs, profiles, and component definitions. 
 
 - [John Jediny's OSCAL Static Site Playground](https://github.com/JJediny/oscal-static-site-playground): a static web application, using Gatsby and the US Web Design System, with hosting on the Federalist platform, to host a modern responsive application with OSCAL data models in JSON format dropped in place.
+
+- [llm-redteam-evidence](https://github.com/Mihirajmera/llm-redteam-evidence): a Python CLI that converts LLM red-team results (garak, promptfoo) into OSCAL 1.1.2 assessment results, with one finding per control carrying attack success rate, tolerance and framework mappings as properties.
 
 - [Metanorma's coradoc-oscal](https://github.com/metanorma/coradoc-oscal): a Ruby utility script to convert Metanorma Coradoc into data in the OSCAL Catalog document instances in YAML format.
 
@@ -141,8 +145,6 @@ Before contributing, please review the [Contribution Guidelines](https://github.
 - [Venturalitica SDK](https://github.com/Venturalitica/venturalitica-sdk): Open-source Python SDK that uses OSCAL for policy-as-code enforcement in ML training pipelines. Generates OSCAL catalog and component definitions for EU AI Act (Arts. 9–15) and ISO 42001 compliance. Also produces CycloneDX ML BOM and Annex IV documentation. `pip install venturalitica`
 
 - [Wendell Piez's OSCAL Profile Import Examiner](https://wendellpiez.github.io/XMLjellysandwich/oscal/import-examiner/): [XMLJellySandwich]((https://github.com/wendellpiez/XMLjellysandwich)): a web-based, in-browser XSLT transform system leveraging SaxonJS. [@wendellpiez](https://github.com/wendellpiez) has focused one demo on validating an OSCAL profile in XML form by validating upstream catalog references.
-
-- [agent-access-review](https://github.com/Mihirajmera/agent-access-review): a Python CLI that reviews AI agent and MCP server access against 12 controls and exports OSCAL 1.1.2 assessment results, with one observation per agent linked to its SHA-256-hashed evidence file.
 
 ## Articles and Blog Posts
 
